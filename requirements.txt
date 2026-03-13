@@ -1,0 +1,4 @@
+deap>=1.4
+matplotlib>=3.7
+numpy>=1.26,<2.0
+rlgym[rl-sim,rl-rlviser]>=2.0
