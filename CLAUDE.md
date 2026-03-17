@@ -1,5 +1,10 @@
 # Rocket League Evolutionary Computing
 
+## Shell / Environment Rules
+- **Always install packages with:** `pip install -q --prefer-binary`
+- Never build from source unless explicitly required.
+- Reason: Claude Code buffers all bash output in memory; verbose builds (numpy, scipy, etc.) cause the Node.js process to grow to 15GB+ and crash. `-q` minimises output, `--prefer-binary` avoids source builds.
+
 ## Project Overview
 Evolutionary computing project using RLGym v2 + RocketSim to evolve neural network controllers for Rocket League bots. Starting with a small population (10) on simple tasks, scaling up over time.
 
